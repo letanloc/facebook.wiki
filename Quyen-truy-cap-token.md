@@ -1,1 +1,1 @@
-Absolute README link](https://developers.facebook.com/tools/explorermethod=GET&path=me%3Ffields%3Did%2Cname&version=v2.6)
+(https://developers.facebook.com/tools/explorermethod=GET&path=me%3Ffields%3Did%2Cname&version=v2.6)
