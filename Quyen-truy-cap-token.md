@@ -1,1 +1,4 @@
-(https://developers.facebook.com/tools/explorermethod=GET&path=me%3Ffields%3Did%2Cname&version=v2.6)
+<p>truy cậ vào</p>
+https://developers.facebook.com/tools/explorer
+chọn nút Get Access Token , chọn ứng dụng.
+
